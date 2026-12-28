@@ -3,6 +3,7 @@ export interface CoffeeShop {
   name: string;
   type: string; // e.g., 'Specialty Coffee', 'Chain', 'Local Roaster'
   rating: number;
+  ratingCount?: number;
   address: string;
   phone?: string;
   latitude: number;
